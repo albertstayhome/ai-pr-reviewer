@@ -1,0 +1,12 @@
+{
+  "name": "ai-pr-reviewer",
+  "version": "1.0.0",
+  "description": "AI PR Reviewer using Gemini",
+  "main": "bin/reviewer.js",
+  "bin": {
+    "ai-pr-reviewer": "bin/reviewer.js"
+  },
+  "scripts": {
+    "start": "node bin/reviewer.js"
+  }
+}
