@@ -3,7 +3,7 @@ const { execSync } = require('child_process');
 
 async function main() {
     console.log("=========================================");
-    console.log("Support the developer: https://polar.sh/albert-dev");
+    console.log("Support the developer: https://polar.sh/albertstayhome");
     console.log("=========================================\n");
 
     const geminiKey = process.env.GEMINI_API_KEY;
@@ -57,7 +57,7 @@ async function main() {
             console.log("\n=== Code Review ===\n");
             console.log(review);
             console.log("\n=========================================");
-            console.log("Support the developer: https://polar.sh/albert-dev");
+            console.log("Support the developer: https://polar.sh/albertstayhome");
             console.log("=========================================\n");
         } else {
             console.log("No review generated.");

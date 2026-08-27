@@ -3,7 +3,7 @@
 A zero-dependency CLI tool and GitHub Action template that fetches the current PR diff (or local git diff) and uses Gemini to provide a comprehensive code review with security, performance, and style suggestions.
 
 ## Support the Developer
-Support me on Polar: [https://polar.sh/albert-dev](https://polar.sh/albert-dev)
+Support me on Polar: [https://polar.sh/albertstayhome](https://polar.sh/albertstayhome)
 
 ## Usage
 
